@@ -8,7 +8,7 @@ export const metadata = {
 
 export default function SkillsPage() {
   return (
-    <main className="py-12">
+    <main className="py-6 sm:py-12">
       <h1 className="text-3xl font-bold tracking-tight">Technical Skills</h1>
       <p className="mt-2 text-neutral-400">
         Languages, frameworks, databases, and tools I work with.

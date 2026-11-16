@@ -7,7 +7,7 @@ export const metadata = {
 
 export default function ContributionPage() {
   return (
-    <main className="py-12">
+    <main className="py-6 sm:py-12">
       <h1 className="text-3xl font-bold tracking-tight">Open Source Contributions</h1>
 
       <div className="mt-8 space-y-5">
@@ -20,7 +20,7 @@ export default function ContributionPage() {
               className="rounded-2xl border border-neutral-800 bg-neutral-900/40"
             >
               <h2 className="border-b border-neutral-800 px-5 py-4 text-lg font-semibold">
-                <a href={repositoryUrl} className="underline-offset-4 hover:underline">
+                <a href={repositoryUrl} className="-my-3 inline-block py-3 underline-offset-4 hover:underline">
                   {name}
                 </a>
               </h2>
@@ -41,7 +41,7 @@ export default function ContributionPage() {
                           key={path}
                           href={`${repositoryUrl}/${path}`}
                           aria-label={`${label} for ${title} in ${name}`}
-                          className="text-neutral-300 underline decoration-neutral-500 underline-offset-4 hover:text-white"
+                          className="-my-3 py-3 text-neutral-300 underline decoration-neutral-500 underline-offset-4 hover:text-white"
                         >
                           {label}
                         </a>

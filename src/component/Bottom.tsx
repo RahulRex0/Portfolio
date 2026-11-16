@@ -4,6 +4,7 @@ const footerLinkStyle = {
   display: "inline-flex",
   alignItems: "center",
   gap: 6,
+  padding: "10px 0", // makes each link a 44px-tall tap target
   color: "inherit",
   cursor: "pointer",
   transition: "color 150ms ease, opacity 150ms ease",
@@ -14,9 +15,10 @@ export default function Bottom() {
     <footer
       style={{
         display: "flex",
+        flexWrap: "wrap",
         justifyContent: "center",
-        gap: 16,
-        padding: 16,
+        columnGap: 16,
+        padding: "6px 16px",
         borderTop: "1px solid #333",
       }}
     >

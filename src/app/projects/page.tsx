@@ -18,7 +18,7 @@ export default function ProjectDisplay(){
   const typedProjects= projects as Project[];
 
   return(
-    <main className="py-12">
+    <main className="py-6 sm:py-12">
       <h1 className="text-3xl font-bold tracking-tight">Projects</h1>
       <p className="mt-2 text-neutral-400">Some things I’ve built and explored.</p>
 

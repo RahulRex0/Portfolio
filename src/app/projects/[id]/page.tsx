@@ -27,8 +27,8 @@ export default async function ProjectDetailPage({params}: Props)
   }
 
   return (
-    <main className="py-12">
-      <Link href="/projects" className="text-sm text-neutral-400 hover:text-white">
+    <main className="py-6 sm:py-12">
+      <Link href="/projects" className="-my-3 inline-block py-3 text-sm text-neutral-400 hover:text-white">
         ← Back to Projects
       </Link>
       <h1 className="mt-6 text-3xl font-bold tracking-tight">{project.title}</h1>
@@ -55,7 +55,7 @@ export default async function ProjectDetailPage({params}: Props)
           href={project.github}
           target="_blank"
           rel="noreferrer"
-          className="rounded-xl bg-white px-4 py-2 text-sm font-medium text-black hover:opacity-90"
+          className="rounded-xl bg-white px-4 py-3 text-sm font-medium text-black hover:opacity-90 sm:py-2"
         >
           GitHub
         </a>
@@ -65,7 +65,7 @@ export default async function ProjectDetailPage({params}: Props)
           href={project.live}
           target="_blank"
           rel="noreferrer"
-          className="rounded-xl border border-neutral-700 px-4 py-2 text-sm font-medium text-white hover:bg-neutral-900"
+          className="rounded-xl border border-neutral-700 px-4 py-3 text-sm font-medium text-white hover:bg-neutral-900 sm:py-2"
         >
           Live Demo
         </a>

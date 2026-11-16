@@ -33,11 +33,11 @@ export default function RootLayout({
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} flex min-h-screen flex-col antialiased bg-neutral-950 text-white`}
+        className={`${geistSans.variable} ${geistMono.variable} flex min-h-dvh flex-col antialiased bg-neutral-950 text-white`}
       >
         <Navbar/>
-        
-        <div style={{ flex: 1, maxWidth: 900, margin: "0 auto", padding: 24, width: "100%" }}>
+
+        <div className="mx-auto w-full max-w-[900px] flex-1 p-4 sm:p-6">
           {children}
         </div>
         <Bottom/>
