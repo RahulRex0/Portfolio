@@ -41,6 +41,13 @@ export default function HomePage() {
           </Link>
 
           <Link
+            href="/contribution"
+            className="rounded-xl border border-neutral-700 px-4 py-2 text-white hover:bg-neutral-900"
+          >
+            Contribution
+          </Link>
+
+          <Link
             href="/contact"
             className="rounded-xl border border-neutral-700 px-4 py-2 text-white hover:bg-neutral-900"
           >

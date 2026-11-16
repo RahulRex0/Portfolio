@@ -11,7 +11,7 @@ const navLinkClassName =
 
 export default function Navbar() {
   return (
-    <nav style={{ display: "flex", gap: 16, padding: 16, borderBottom: "1px solid #333" }}>
+    <nav className="flex flex-wrap gap-x-3 gap-y-2 p-4 sm:gap-x-4" style={{ borderBottom: "1px solid #333" }}>
       <Link href="/" style={navLinkStyle} className={navLinkClassName}>
         Home
       </Link>
@@ -20,6 +20,9 @@ export default function Navbar() {
       </Link>
       <Link href="/skills" style={navLinkStyle} className={navLinkClassName}>
         Skills
+      </Link>
+      <Link href="/contribution" style={navLinkStyle} className={navLinkClassName}>
+        Contribution
       </Link>
       <Link href="/contact" style={navLinkStyle} className={navLinkClassName}>
         Contact
