@@ -2,7 +2,7 @@ import { openSourceContributions } from "@/data/contributions";
 
 export const metadata = {
   title: "Open Source Contributions - Rahul Rex",
-  description: "Rahul Rex’s open source contributions to Free My TV, nxnative, NX2Apple, and NuvioTV.",
+  description: "Rahul Rex’s open source contributions to Delistd, Free My TV, nxnative, NX2Apple, and NuvioTV.",
 };
 
 export default function ContributionPage() {

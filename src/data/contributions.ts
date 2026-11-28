@@ -13,6 +13,27 @@ type RepositoryContributions = {
 
 export const openSourceContributions: RepositoryContributions[] = [
   {
+    name: "Delistd",
+    repository: "drumandbytes/delistd",
+    contributions: [
+      {
+        title: "Privacy contacts and opt-out instructions",
+        summary: "Corrected deletion and opt-out instructions for Claritas, PeopleConnect, and Collective Data Solutions, replacing outdated contact details and clarifying how to submit a request.",
+        status: "Merged",
+        links: [{ label: "PR #341", path: "pull/341" }],
+      },
+      {
+        title: "Data broker deletion email failures",
+        summary: "Documented delivery failures for 16 listed data broker contacts. The maintainers closed the report after the fixes in PR #341 and their follow-up PR #344.",
+        status: "Resolved bug report",
+        links: [
+          { label: "Issue #340", path: "issues/340" },
+          { label: "Maintainer follow-up #344", path: "pull/344" },
+        ],
+      },
+    ],
+  },
+  {
     name: "Free My TV",
     repository: "simbasjungles/free-my-tv",
     contributions: [
