@@ -44,7 +44,7 @@ export default function HomePage() {
             href="/contribution"
             className="rounded-xl border border-neutral-700 px-4 py-2.5 text-white hover:bg-neutral-900 sm:py-2"
           >
-            Contribution
+            Open-Source Contributions
           </Link>
 
           <Link

@@ -1,14 +1,14 @@
 import { openSourceContributions } from "@/data/contributions";
 
 export const metadata = {
-  title: "Open Source Contributions - Rahul Rex",
-  description: "Rahul Rex’s open source contributions to Delistd, Free My TV, nxnative, NX2Apple, and NuvioTV.",
+  title: "Open-Source Contributions - Rahul Rex",
+  description: "Rahul Rex’s open-source contributions to Delistd, Free My TV, nxnative, NX2Apple, and NuvioTV.",
 };
 
 export default function ContributionPage() {
   return (
     <main className="py-6 sm:py-12">
-      <h1 className="text-3xl font-bold tracking-tight">Open Source Contributions</h1>
+      <h1 className="text-3xl font-bold tracking-tight">Open-Source Contributions</h1>
 
       <div className="mt-8 space-y-5">
         {openSourceContributions.map(({ name, repository, contributions }) => {
