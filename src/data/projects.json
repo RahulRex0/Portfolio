@@ -2,7 +2,7 @@
   {
     "id": 5,
     "title": "AI learning with your own subscription",
-    "description": "A self-hosted AI learning workspace that turns study goals into guided lessons, flashcards, quizzes, and personalized study roadmaps.",
+    "description": "Bring your own ChatGPT subscription to Study AI. Get adaptive tutoring, flashcards, quizzes, and study roadmaps in a self-hosted workspace. Connect an eligible plan locally or use another AI provider.",
     "tech": [
       "Next.js",
       "React",
