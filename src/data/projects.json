@@ -1,4 +1,18 @@
 [
+  {
+    "id": 5,
+    "title": "Study AI",
+    "description": "A self-hosted AI learning workspace that turns study goals into guided lessons, flashcards, quizzes, and personalized study roadmaps.",
+    "tech": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Express.js",
+      "PostgreSQL"
+    ],
+    "github": "https://github.com/RahulRex0/AI-learning-with-your-own-subscription",
+    "live": ""
+  },
     {
     "id": 1,
     "title": "Group Chat App",
