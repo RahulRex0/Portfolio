@@ -1,7 +1,7 @@
 [
   {
     "id": 5,
-    "title": "Study AI",
+    "title": "AI learning with your own subscription",
     "description": "A self-hosted AI learning workspace that turns study goals into guided lessons, flashcards, quizzes, and personalized study roadmaps.",
     "tech": [
       "Next.js",
